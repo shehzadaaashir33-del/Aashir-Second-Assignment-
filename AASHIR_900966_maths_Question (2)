@@ -1,0 +1,1421 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "f2af057c-659b-4fba-910c-ea7902d7e694",
+   "metadata": {},
+   "source": [
+    "# Question\n",
+    "## 1) Area of a Rectanguler:"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 142,
+   "id": "a4c07d6b-6e58-4041-a63b-7a2ffbfb32f0",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter length: 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "length= float(input('Enter length:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 143,
+   "id": "f0ce1955-7d32-4dca-bb30-49918d2d844e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter width: 4\n"
+     ]
+    }
+   ],
+   "source": [
+    "width= float(input('Enter width:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 144,
+   "id": "7017a849-73af-48d2-b237-20e39fc73c89",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Area of a Rectangle= 8.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "Area=length*width\n",
+    "print('Area of a Rectangle=',Area)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "47eba9b7-eda3-48a5-a9d5-216a8f35abcd",
+   "metadata": {},
+   "source": [
+    "## 2) Circumference of a circle:"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 259,
+   "id": "4f062d93-1910-499e-a2d7-2be21f0b4546",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter radius(r): 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "r= float(input('Enter radius(r):'))\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 257,
+   "id": "b88b4700-da7e-4a3e-8913-2aa68041b024",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "pi=3.14"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 260,
+   "id": "bddc6438-10f3-4743-8ce7-fee7d3759e0c",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Circumference= 12.56\n"
+     ]
+    }
+   ],
+   "source": [
+    "circumference=2*pi*r\n",
+    "print('Circumference=',circumference)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "bf2687b1-acbc-4178-af54-2394215ca73b",
+   "metadata": {},
+   "source": [
+    "## 3) Simple Interest:"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 155,
+   "id": "df41aad3-ce24-4aa8-a7ee-4249c240270c",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter principal: 1000\n"
+     ]
+    }
+   ],
+   "source": [
+    "principal= float(input('Enter principal:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 156,
+   "id": "ac9d3598-da3e-4453-a413-ce32971ac31b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter rate: 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "rate= float(input('Enter rate:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 157,
+   "id": "efe1502e-ec8f-402e-b011-4c1cf14b0ecf",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter time: 3\n"
+     ]
+    }
+   ],
+   "source": [
+    "time=float(input('Enter time:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 158,
+   "id": "1c4e29a1-9b66-49c6-a5ed-1a7d7eb0e649",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Simple Interest= 6000.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "simple_interest= (principal*rate*time)\n",
+    "print('Simple Interest=',simple_interest)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "db4f68bd-c0d4-4790-9d05-e6aa26168837",
+   "metadata": {},
+   "source": [
+    "## 4) Speed of an Object:"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 152,
+   "id": "9afdb05c-636f-4fa4-97f0-3ec008141fb6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter distance: 20\n"
+     ]
+    }
+   ],
+   "source": [
+    "distance= float(input('Enter distance:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 153,
+   "id": "e66338e4-b4f9-4521-9832-7bdc6ff30aed",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter time: 4\n"
+     ]
+    }
+   ],
+   "source": [
+    "time= float(input('Enter time:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 154,
+   "id": "497cb9d6-34dd-4f3a-8ab1-b8dae2a70306",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Speed of Object= 5.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "speed= distance/time\n",
+    "print('Speed of Object=',speed)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "e12388ba-72ca-494c-95d1-0fe6050fc2e7",
+   "metadata": {},
+   "source": [
+    "## 5) BMI Calculator"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 159,
+   "id": "73e970fa-b185-4437-a0a4-9d4515008b9c",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter weight (in kilogram): 50\n"
+     ]
+    }
+   ],
+   "source": [
+    "weight= float(input('Enter weight (in kilogram):'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 160,
+   "id": "c273c953-e375-4113-901a-f637c30d4089",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter height (in meters): 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "height= float(input('Enter height (in meters):'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 161,
+   "id": "8c82022f-875f-4d06-bdd7-8b20765754bc",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "BMI= 12.5\n"
+     ]
+    }
+   ],
+   "source": [
+    "bmi= weight/(height**2)\n",
+    "print('BMI=',bmi)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a3e3fb6c-b4a8-490a-9951-39b149b52fd5",
+   "metadata": {},
+   "source": [
+    "## 6) Force Using Newton's Second Law"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 162,
+   "id": "557a1ca9-f53c-4540-8c8f-eceb4b911269",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter m (mass in kilograms): 10\n"
+     ]
+    }
+   ],
+   "source": [
+    "m= float(input('Enter m (mass in kilograms):'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 163,
+   "id": "e1465a33-88fd-460e-8398-70bb0aef2098",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter a(acceleration in meters/second^2): 5\n"
+     ]
+    }
+   ],
+   "source": [
+    "a= float(input('Enter a(acceleration in meters/second^2):'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 164,
+   "id": "5b0d088b-a746-4165-b9e7-2b76dc069cbf",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Force= 50.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "force= m*a\n",
+    "print ('Force=', force)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "735cd2db-26ee-4596-9da7-b924a6c2ea29",
+   "metadata": {},
+   "source": [
+    "## 7) Compound Interest"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 165,
+   "id": "ba276e1b-7eed-4aa7-a086-b0a02ccceb77",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter P: 1000\n"
+     ]
+    }
+   ],
+   "source": [
+    "P= float(input('Enter P:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 168,
+   "id": "fe7b455e-7e14-4b89-a582-214e47b05ded",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter r: 0.10\n"
+     ]
+    }
+   ],
+   "source": [
+    "r= float(input('Enter r:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 166,
+   "id": "d13a23c8-361a-47cd-a586-55a07d07d410",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter n: 1\n"
+     ]
+    }
+   ],
+   "source": [
+    "n= int(input('Enter n:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 167,
+   "id": "b2d391e2-cdd7-4bbc-8cc2-7b0a29c05d2a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter t: 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "t= float(input('Enter t:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 170,
+   "id": "309431a9-edf7-44c3-a7c0-25840c810e34",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Total Amount= 909.090909090909\n"
+     ]
+    }
+   ],
+   "source": [
+    "A= P*(1+r/n)**(n-t)\n",
+    "print('Total Amount=',A)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "704691d5-2fae-4d54-bb77-e98a51e9370d",
+   "metadata": {},
+   "source": [
+    "## 8) Perimeter of a Triangle"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 171,
+   "id": "9c0e75a3-9f4f-4f32-ad85-e2b470b8fc72",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter a: 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "a=float(input('Enter a:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 172,
+   "id": "5ff9ca29-89ce-4466-999e-9ddc758185bf",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter b: 3\n"
+     ]
+    }
+   ],
+   "source": [
+    "b=float(input('Enter b:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 173,
+   "id": "010ce387-20c5-428c-9e5e-c1a3b8b2f040",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter c: 5\n"
+     ]
+    }
+   ],
+   "source": [
+    "c=float(input('Enter c:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 174,
+   "id": "4af0abd3-5890-48d3-803b-e56cd25c5085",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Perimeter of Triangle= 10.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "perimeter= a+b+c\n",
+    "print('Perimeter of Triangle=',perimeter)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "cca1c78c-498f-45c1-a662-459d80cb5ac2",
+   "metadata": {},
+   "source": [
+    "## 9) Volume of a Sphere: "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 181,
+   "id": "80705c6a-bfe2-4c28-9876-4cbc49baf50a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter r: 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "r= float(input('Enter r:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 182,
+   "id": "320a2da7-4b08-4077-a444-ab4b2ff31cb3",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Volume of a Sphere= 33.49333333333333\n"
+     ]
+    }
+   ],
+   "source": [
+    "volume=(4/3)*3.14*(r**3)\n",
+    "print('Volume of a Sphere=',volume)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "32525247-46e8-4a25-865f-a95303481da5",
+   "metadata": {},
+   "source": [
+    "## 10) Kinetic Energy:"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 184,
+   "id": "b56cd20d-954f-49c3-9f38-4e5af3603715",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter m (mass in kilogrm): 4\n"
+     ]
+    }
+   ],
+   "source": [
+    "m= float(input('Enter m (mass in kilogrm):'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 183,
+   "id": "9cc2126e-73d1-4eb2-873e-c4075aa6ef9e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter v (velocity in meter per secon): 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "v= float(input('Enter v (velocity in meter per second):'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 186,
+   "id": "0fbf4680-4353-4d12-96d5-aeca9070bc10",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Kinetic Energy= 8.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "Kinetic_Energy=(1/2)*m*(v**2)\n",
+    "print('Kinetic Energy=',Kinetic_Energy) "
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "202a2a08-aafc-4c18-87c1-1a5742ed5deb",
+   "metadata": {},
+   "source": [
+    "## 11) Quadratic Equation Roots: "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 215,
+   "id": "1b7f2bdd-72e8-4cd7-9bb6-30273450c6a5",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter a: 1\n"
+     ]
+    }
+   ],
+   "source": [
+    "a=float(input('Enter a:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 219,
+   "id": "ff1c7e5a-5886-40fe-a145-709fbae96d8c",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter b: -3\n"
+     ]
+    }
+   ],
+   "source": [
+    "b=float(input('Enter b:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 217,
+   "id": "128424e2-69cc-4217-9a15-f43a180350f6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter c: 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "c=float(input('Enter c:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 220,
+   "id": "d9deebc2-5cdb-4eff-b198-5cbf6315a757",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "x1= 1.75\n",
+      "x2= 1.25\n"
+     ]
+    }
+   ],
+   "source": [
+    "x1= (-b+(b**2-4*a*c)**1/2)/(2*a)\n",
+    "x2= (-b-(b**2-4*a*c)**1/2)/(2*a)\n",
+    "\n",
+    "print('x1=',x1)\n",
+    "print('x2=',x2)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "29df7591-e1ca-4e5c-b45b-244ec2b4088e",
+   "metadata": {},
+   "source": [
+    "## 12) Temperature Conversion: "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 221,
+   "id": "b378f5ca-ae68-4f2d-9a2d-a002890b5759",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter C (temperature in celsius): 10\n"
+     ]
+    }
+   ],
+   "source": [
+    "C=float(input('Enter C (temperature in celsius):'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 222,
+   "id": "d927d81c-1083-4a48-98c0-234c8f0ca3af",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Temperature in Fahrenheit= 50.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "F=(9/5)*C+32\n",
+    "print('Temperature in Fahrenheit=',F)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "df801258-6179-4839-a0c2-8a5d22ea915d",
+   "metadata": {},
+   "source": [
+    "## 13) Gravitational Force: "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 225,
+   "id": "880c223e-4797-4be5-b862-37b466828994",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter m1: 10\n"
+     ]
+    }
+   ],
+   "source": [
+    "m1=float(input('Enter m1:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 226,
+   "id": "eb60bf48-0505-4a9c-972f-f7000bebac75",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter m2: 20\n"
+     ]
+    }
+   ],
+   "source": [
+    "m2=float(input('Enter m2:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 227,
+   "id": "9943f582-48a2-461c-ba49-cb5d3a67a1e9",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter r: 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "r=float(input('Enter r:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 223,
+   "id": "dbd71406-62d6-4430-a72a-92f83ea13600",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "G= 6.6743e-11"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 228,
+   "id": "b57f2a69-e422-4717-98ba-2b0dc170ea4a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Gravitational Force= 3.3371499999999998e-09\n"
+     ]
+    }
+   ],
+   "source": [
+    "F=G*(m1*m2)/(r**2)\n",
+    "print('Gravitational Force=',F)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "39cfd479-32e8-4b8b-8d83-277589334b59",
+   "metadata": {},
+   "source": [
+    "## 14) Volume of a Cylinder: "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 229,
+   "id": "1d563e1d-5bb2-42b0-be3e-2b02579bfb9b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter r: 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "r=float(input('Enter r:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 230,
+   "id": "5ccd3a87-c3d2-466c-a3e2-a50409ff7a55",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter h: 3\n"
+     ]
+    }
+   ],
+   "source": [
+    "h=float(input('Enter h:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 231,
+   "id": "931c4cb1-4b82-4480-8be3-92f65b370df1",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "pi=3.14"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 232,
+   "id": "2549f6f7-9a41-4188-bdae-d2b90fb9fe64",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Volume= 37.699079999999995\n"
+     ]
+    }
+   ],
+   "source": [
+    "volume=3.14159*(r**2)*h\n",
+    "print('Volume=',volume)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "f6ab5d91-e24a-4730-bb6b-9035b8fd88c2",
+   "metadata": {},
+   "source": [
+    "## 15) Pressure: "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 233,
+   "id": "a1f4edf1-f75b-4b21-a2e6-b84b9c21c36f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter F: 20\n"
+     ]
+    }
+   ],
+   "source": [
+    "F=float(input('Enter F:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 234,
+   "id": "21109564-c353-46f4-9ba4-3afc5e2ea948",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter A: 5\n"
+     ]
+    }
+   ],
+   "source": [
+    "A=float(input('Enter A:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 235,
+   "id": "d1615f98-b755-4a6b-95f1-685932da6533",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Pressure= 4.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "P= F/A\n",
+    "print('Pressure=',P)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "07ea67e7-933f-4188-9963-ba7aabbdcc06",
+   "metadata": {},
+   "source": [
+    "## 16) Electric Power:"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 236,
+   "id": "9c79d695-5e7e-4ae4-9ddb-732aeb5b59c1",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter V: 20\n"
+     ]
+    }
+   ],
+   "source": [
+    "V=float(input('Enter V:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 237,
+   "id": "331854e5-2ba2-4c90-abab-597e0ccedf70",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter I: 5\n"
+     ]
+    }
+   ],
+   "source": [
+    "I=float(input('Enter I:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 238,
+   "id": "e248775b-e854-49b0-ae41-8b73e6167384",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Power= 4.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "P= V/I\n",
+    "print('Power=',P)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a8bc2651-6bf9-48bd-b77d-1149eb8172f4",
+   "metadata": {},
+   "source": [
+    "## 17) Perimeter of a Circle (Circumference): "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 239,
+   "id": "d2312ebf-5f5d-4f6b-bd77-231708404fbf",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter r: 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "r=float(input('Enter r:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 240,
+   "id": "55f1060b-27d3-452c-b324-c12654cee05c",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "pi=3.14"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 241,
+   "id": "280b085c-9f4a-4241-9a28-746b337d5778",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Perimeter= 12.56\n"
+     ]
+    }
+   ],
+   "source": [
+    "P=2*pi*r\n",
+    "print('Perimeter=',P)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "35fde51c-b291-43cf-8a05-26dcf1a1d6ea",
+   "metadata": {},
+   "source": [
+    "## 18) Future Value in Savings:"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 242,
+   "id": "3b87cb25-93d3-41ae-b4e3-6446f5f498f5",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter PV: 1000\n"
+     ]
+    }
+   ],
+   "source": [
+    "PV=float(input('Enter PV:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 243,
+   "id": "bba0c633-020e-4cf8-a70c-5340af43d794",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter r: 0.10\n"
+     ]
+    }
+   ],
+   "source": [
+    "r=float(input('Enter r:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 244,
+   "id": "19a1c03a-7531-4d54-8370-0ca6d52f5568",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter t: 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "t=float(input('Enter t:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 245,
+   "id": "9b7d21b2-6117-4b9e-a0fb-5f53243e97b6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Future Value= 1210.0000000000002\n"
+     ]
+    }
+   ],
+   "source": [
+    "FV= PV*((1+r)**t)\n",
+    "print('Future Value=',FV)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "16469508-2380-4b71-ab51-36cde29248cf",
+   "metadata": {},
+   "source": [
+    "## 19) Work Done by a Force"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 246,
+   "id": "ff4bb9b9-2dfe-4ce1-b752-8e8d39d8868f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter f: 10\n"
+     ]
+    }
+   ],
+   "source": [
+    "f=float(input('Enter f:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 247,
+   "id": "667376af-f6d4-451f-b2d1-a1f4d40ab59c",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter d: 5\n"
+     ]
+    }
+   ],
+   "source": [
+    "d=float(input('Enter d:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 248,
+   "id": "9c3bd2fa-75a6-4e52-b9bc-a6cf83bb9a35",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter theta: 0\n"
+     ]
+    }
+   ],
+   "source": [
+    "theta=float(input('Enter theta:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 249,
+   "id": "6fb67cdc-9455-448d-a86c-0dc80c7f7c6e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Work Done= 50.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "import math\n",
+    "W= f*d*math.cos(math.radians(theta))\n",
+    "print('Work Done=',W)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "0dc13141-c096-4bc9-9d0b-576c5b128e0a",
+   "metadata": {},
+   "source": [
+    "## 20) Heat Transfer:"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 250,
+   "id": "98e16884-d2a9-46a6-bbfe-a68714b90bc9",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter m: 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "m=float(input('Enter m:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 251,
+   "id": "39c547bc-b1f6-4d91-b8d9-6318537945f0",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter c: 4\n"
+     ]
+    }
+   ],
+   "source": [
+    "c=float(input('Enter c:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 252,
+   "id": "5ccd0211-10ba-44fc-8fae-a62e2934cd08",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter T: 5\n"
+     ]
+    }
+   ],
+   "source": [
+    "delta_T=float(input('Enter delta_T:'))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 255,
+   "id": "6f251d6c-1ea6-400d-ade8-3718705360ee",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Heat Transferred= 40.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "Q= m*c*delta_T\n",
+    "print('Heat Transferred=',Q)"
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.6"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
